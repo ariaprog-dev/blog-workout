@@ -221,7 +221,7 @@ G3710を導入することで、デッドリフトの重量が伸び、背中の
 
 GOLD'S GYM パワーグリップ プロ G3710は、宅トレを次のレベルへと押し上げ、自宅での健康と理想の身体づくりをサポートするパートナーとなることが期待されます。この選択が、トレーニングライフに変化をもたらすことが期待されます。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/proiron-power-grip/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">PROIRON パワーグリップ：なぜ「狙った筋肉」を逃さない？宅トレ解剖学の真実</a> ／ <a href="/blog/home-training-gloves-wrist-wraps-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">手首の不安解消！宅トレグローブ選びで失敗しないための徹底比較</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/proiron-power-grip/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">PROIRON パワーグリップ：なぜ「狙った筋肉」を逃さない？宅トレ解剖学の真実</a> ／ <a href="/blog/home-training-gloves-wrist-wraps-review-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">手首の不安解消！宅トレグローブ選びで失敗しないための徹底比較</a> ／ <a href="/blog/training-belt-buckle-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">トレーニングベルト比較｜留め具と体感</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #16a34a; border-radius: 8px; background: #f0fdf4; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>GOLDS GYM パワーグリップ プロ</strong></div>

@@ -126,7 +126,7 @@ HMBサプリの摂取粒数は1日12粒と多めに設定されている場合�
 
 粒はやや大きめの設計ですが、飲み込みやすさや匂いの少なさといった点で継続しやすい仕様となっています。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/dearnatura-49amino-review-taste-daily/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">宅トレ愛好家が選ぶ！ディアナチュラ49種アミノで毎日を最適化する戦略</a> ／ <a href="/blog/valx-protein-home-workout-muscle/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">VALXホエイプロテインWPCの特徴と評価！味・溶けやすさ・WPC/WPI比較を徹底検証</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/dearnatura-49amino-review-taste-daily/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">宅トレ愛好家が選ぶ！ディアナチュラ49種アミノで毎日を最適化する戦略</a> ／ <a href="/blog/valx-protein-home-workout-muscle/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">VALXホエイプロテインWPCの特徴と評価！味・溶けやすさ・WPC/WPI比較を徹底検証</a> ／ <a href="/blog/creatine-monohydrate-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">クレアチン選び方｜純度・認証・1g単価比較</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #16a34a; border-radius: 8px; background: #f0fdf4; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ドラゴンマッスル HMB 360粒</strong></div>

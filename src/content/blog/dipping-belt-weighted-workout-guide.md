@@ -160,7 +160,7 @@ sidebarProducts:
 
 これは、安全かつ効果的に筋肥大を促すための鉄則です。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/ab-straps-hanging-abs-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">アブストラップ（懸垂腹筋）の選び方ガイド｜ベルト耐荷重とパッド厚のチェック基準</a> ／ <a href="/blog/alinco-pull-up-machine-fa900b/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ALINCO FA900Bを自宅に導入すべき理由。懸垂の解剖学的メリットと価格を検証</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/ab-straps-hanging-abs-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">アブストラップ（懸垂腹筋）の選び方ガイド｜ベルト耐荷重とパッド厚のチェック基準</a> ／ <a href="/blog/alinco-pull-up-machine-fa900b/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ALINCO FA900Bを自宅に導入すべき理由。懸垂の解剖学的メリットと価格を検証</a> ／ <a href="/blog/training-belt-buckle-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">トレーニングベルト比較｜留め具と体感</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #16a34a; border-radius: 8px; background: #f0fdf4; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>ディッピングベルト ディプスベルト ディップスベルト</strong></div>
