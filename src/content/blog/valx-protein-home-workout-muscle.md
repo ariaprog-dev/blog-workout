@@ -95,7 +95,7 @@ VALXは、山本義徳氏の長年の知見を凝縮し、以下の3大クオリ
 
 **【表の見方のポイント】** 表の2行目「タンパク質含有率（約77% vs 約86%以上）」と3行目「乳糖の含有量（お腹の緩さ）」を比較してください。牛乳を飲むとお腹がゴロゴロしやすい乳糖不耐症の方や、極限まで脂質・糖質をカットしたい減量期にはWPIが適した選択肢となりますが、日常の費用対効果を優先するならWPCが有力な選択肢となります。
 
-| 比較項目 | VALX ホエイプロテイン WPC | VALX ホエイプロテイン WPI PERFECT |
+| 比較項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DVALX%2520%25E3%2583%259B%25E3%2582%25A8%25E3%2582%25A4%25E3%2583%2597%25E3%2583%25AD%25E3%2583%2586%25E3%2582%25A4%25E3%2583%25B3%2520WPC" target="_blank" rel="noopener noreferrer sponsored">VALX ホエイプロテイン WPC</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DVALX%2520%25E3%2583%259B%25E3%2582%25A8%25E3%2582%25A4%25E3%2583%2597%25E3%2583%25AD%25E3%2583%2586%25E3%2582%25A4%25E3%2583%25B3%2520WPI%2520PERFECT" target="_blank" rel="noopener noreferrer sponsored">VALX ホエイプロテイン WPI PERFECT</a> |
 | :--- | :--- | :--- |
 | <strong>精製方法</strong> | 濃縮乳清タンパク質（標準製法） | 分離乳清タンパク質（イオン交換・膜分離） |
 | <strong>タンパク質含有率（無水物換算値）</strong> | <strong>約76%〜82%（フレーバーにより変動）</strong> | <strong>約88%〜90%前後（公式仕様確認）</strong> |

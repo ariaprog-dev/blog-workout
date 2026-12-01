@@ -161,7 +161,7 @@ IROTECの最大の特徴は、単なるダンベル用ベンチにとどまら�
 
 **【表の見方のポイント】** 表の2行目「フレーム構造（足元スペース）」と4行目「シート隙間」に注目してほしい。高重量ダンベルプレスで踏ん張りを効かせるには足元がフラットな3点支持（①リーディングエッジ）が有利であり、シートの隙間が4cm未満であるほど背中の落ち込みを防ぎ腰椎を安全に保護できる。
 
-| 比較項目 | ① LEADING EDGE LE-B80 | ② IROTEC マルチポジション | ③ 3WAY格安可変ベンチ |
+| 比較項目 | ① <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DLEADING%2520EDGE%2520LE-B80" target="_blank" rel="noopener noreferrer sponsored">LEADING EDGE LE-B80</a> | ② <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DIROTEC%2520%25E3%2583%259E%25E3%2583%25AB%25E3%2583%2581%25E3%2583%259D%25E3%2582%25B8%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3" target="_blank" rel="noopener noreferrer sponsored">IROTEC マルチポジション</a> | ③ 3WAY格安可変ベンチ |
 | :--- | :--- | :--- | :--- |
 | <strong>耐荷重スペック</strong> | <strong>300kg（公的検査合格）</strong> | 約200kg以上（ヘビー設計） | 200kg〜250kg公称 |
 | <strong>本体重量</strong> | 約18kg（扱いやすい剛性） | <strong>約33kg（据え置き超重量）</strong> | 約10〜12kg（超軽量） |

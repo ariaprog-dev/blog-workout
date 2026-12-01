@@ -128,7 +128,7 @@ sidebarProducts:
 **【表の見方のポイント】**
 プッシュアップバーの選び方では、特に「グリップの形状」「台座の安定性」「静音・床保護」の3点が重要です。ご自身のトレーニング環境や重視したいポイントに合わせて、以下の表で各商品の特徴を比較検討してください。
 
-| 項目 | Rozally プッシュアップバー | プッシュアップスタンド (82003) | GronG プッシュアップバー |
+| 項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DRozally%2520%25E3%2583%2597%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%2590%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored">Rozally プッシュアップバー</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2597%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589" target="_blank" rel="noopener noreferrer sponsored">プッシュアップスタンド (82003)</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DGronG%2520%25E3%2583%2597%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%25E3%2583%2590%25E3%2583%25BC" target="_blank" rel="noopener noreferrer sponsored">GronG プッシュアップバー</a> |
 | :--- | :--- | :--- | :--- |
 | <strong>グリップの形状・太さ</strong> | 掴みやすい傾斜、直径3.0cm | 厚く柔らかなスポンジ、握りやすい | 太めのグリップ（厚み約3.5cm） |
 | <strong>台座の安定性</strong> | 特定の記載なし | 四つ足設計、5mm厚クッション、耐荷重250kg | 広い設置面、耐荷重150kg |

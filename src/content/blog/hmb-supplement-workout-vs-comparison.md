@@ -137,7 +137,7 @@ HMBサプリの摂取粒数は1日12粒と多めに設定されている場合�
 
 ここからは、2つの商品を具体的な数字と特徴で比較していきましょう。
 
-| 比較項目 | HMB MAX pro 432粒 | ドラゴンマッスル HMB 360粒 |
+| 比較項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DHMB%2520MAX%2520pro%2520432%25E7%25B2%2592" target="_blank" rel="noopener noreferrer sponsored">HMB MAX pro 432粒</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E3%2583%2589%25E3%2583%25A9%25E3%2582%25B4%25E3%2583%25B3%25E3%2583%259E%25E3%2583%2583%25E3%2582%25B9%25E3%2583%25AB%2520HMB%2520360%25E7%25B2%2592" target="_blank" rel="noopener noreferrer sponsored">ドラゴンマッスル HMB 360粒</a> |
 | --- | --- | --- |
 | <strong>価格・在庫</strong> | 各ショップで確認 | 各ショップで確認 |
 | <strong>HMBカルシウム総量</strong> | 110,000mg | 100,000mg |

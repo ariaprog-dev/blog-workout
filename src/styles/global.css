@@ -136,6 +136,21 @@ th {
 	font-weight: 700;
 }
 
+th a, td a,
+.prose table th a,
+.prose table td a {
+	color: #9a3412;
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+th a:hover, td a:hover,
+.prose table th a:hover,
+.prose table td a:hover {
+	color: var(--accent-dark);
+}
+
 img {
 	max-width: 100%;
 	height: auto;

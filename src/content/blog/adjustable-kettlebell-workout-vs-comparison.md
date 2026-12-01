@@ -120,7 +120,7 @@ PE素材は床に優しく、万が一落としてしまってもフローリン
 **【表の見方のポイント】**
 最大重量でご自身のトレーニングレベルや目標を判断してください。重量調整のしやすさは、トレーニング中の効率や集中力に直結します。価格は初期投資として重要ですが、将来的な重量アップや使い勝手も考慮して総合的に比較検討しましょう。
 
-| 比較項目 | 注水式可変ケトルベル | AXIS FIT 可変式ケトルベル |
+| 比較項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E6%25B3%25A8%25E6%25B0%25B4%25E5%25BC%258F%25E5%258F%25AF%25E5%25A4%2589%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25AB%25E3%2583%2599%25E3%2583%25AB" target="_blank" rel="noopener noreferrer sponsored">注水式可変ケトルベル</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DAXIS%2520FIT%2520%25E5%258F%25AF%25E5%25A4%2589%25E5%25BC%258F%25E3%2582%25B1%25E3%2583%2588%25E3%2583%25AB%25E3%2583%2599%25E3%2583%25AB" target="_blank" rel="noopener noreferrer sponsored">AXIS FIT 可変式ケトルベル</a> |
 | :--- | :--- | :--- |
 | <strong>最大重量</strong> | 約10kg | <strong>20kg</strong> |
 | <strong>最小重量</strong> | 約2kg | 2kg |

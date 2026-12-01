@@ -110,10 +110,10 @@ sidebarProducts:
 
 | モデル名 | 全長 | シャフト径 | 重量（1本） | セット内容 | 対応目安・向いている用途 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| IROTEC ロングスクリュー55 | 55cm（550mm） | φ28mm | 3kg | 1本＋カラー付 | 両手プレスと高重量の両立（550mm標準・実用目安40〜48kg級 ※公式耐荷重非公開） |
-| WILD FIT 550mm 2本セット | 550mm | φ28mm | 3kg | 2本セット＋カラー4個 | グリップ130mm/スリーブ200mm明記・片手60kg専用設計 |
-| GronG ダンベルシャフト 45cm | 約45cm（450mm） | φ28mm | 約2.5kg | 1本＋ラバー付カラー2個 | 40cm前後からの軽度拡張・片手25〜30kg前後の取り回し重視 |
-| IROTEC スーパーロング65 | 約65cm（650mm） | φ28mm | 約3.3kg（カラー含） | 1本＋カラー付 | スリーブ約25cm・ワンハンドロウ等の単腕高重量種目特化 |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DIROTEC%2520%25E3%2583%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25A5%25E3%2583%25BC55" target="_blank" rel="noopener noreferrer sponsored">IROTEC ロングスクリュー55</a> | 55cm（550mm） | φ28mm | 3kg | 1本＋カラー付 | 両手プレスと高重量の両立（550mm標準・実用目安40〜48kg級 ※公式耐荷重非公開） |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DWILD%2520FIT%2520550mm%25202%25E6%259C%25AC%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588" target="_blank" rel="noopener noreferrer sponsored">WILD FIT 550mm 2本セット</a> | 550mm | φ28mm | 3kg | 2本セット＋カラー4個 | グリップ130mm/スリーブ200mm明記・片手60kg専用設計 |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DGronG%2520%25E3%2583%2580%25E3%2583%25B3%25E3%2583%2599%25E3%2583%25AB%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%2595%25E3%2583%2588%252045cm" target="_blank" rel="noopener noreferrer sponsored">GronG ダンベルシャフト 45cm</a> | 約45cm（450mm） | φ28mm | 約2.5kg | 1本＋ラバー付カラー2個 | 40cm前後からの軽度拡張・片手25〜30kg前後の取り回し重視 |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DIROTEC%2520%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%2591%25E3%2583%25BC%25E3%2583%25AD%25E3%2583%25B3%25E3%2582%25B065" target="_blank" rel="noopener noreferrer sponsored">IROTEC スーパーロング65</a> | 約65cm（650mm） | φ28mm | 約3.3kg（カラー含） | 1本＋カラー付 | スリーブ約25cm・ワンハンドロウ等の単腕高重量種目特化 |
 
 ## 用途別・ロングシャフト4モデルの詳細比較
 

@@ -143,7 +143,7 @@ sidebarProducts:
 
 ### IROTEC 30kg 可変式ダンベル 比較表
 
-| 比較項目 | IROTEC ラバーダンベル 60KG セット | IROTEC アイアンダンベル 60KGセット |
+| 比較項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DIROTEC%2520%25E3%2583%25A9%25E3%2583%2590%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25B3%25E3%2583%2599%25E3%2583%25AB%252060KG%2520%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588" target="_blank" rel="noopener noreferrer sponsored">IROTEC ラバーダンベル 60KG セット</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787717&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DIROTEC%2520%25E3%2582%25A2%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25B3%25E3%2583%2599%25E3%2583%25AB%252060KG%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588" target="_blank" rel="noopener noreferrer sponsored">IROTEC アイアンダンベル 60KGセット</a> |
 | :--- | :--- | :--- |
 | <strong>価格・在庫</strong> | 各ショップで確認（ラバー保護仕様） | 各ショップで確認（鉄製スタンダード） |
 | <strong>プレート素材</strong> | ラバー（外周）＋アイアン | アイアン |
