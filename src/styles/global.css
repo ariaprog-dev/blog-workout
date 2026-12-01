@@ -149,6 +149,16 @@ th a:hover, td a:hover,
 .prose table th a:hover,
 .prose table td a:hover {
 	color: var(--accent-dark);
+	background-color: var(--accent-light);
+	text-decoration-thickness: 2px;
+	border-radius: 3px;
+}
+
+@media (max-width: 640px) {
+	.prose table th:last-child,
+	.prose table td:last-child {
+		min-width: 9rem;
+	}
 }
 
 img {
