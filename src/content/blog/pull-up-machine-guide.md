@@ -2,6 +2,7 @@
 title: 'チンニングマシン（懸垂マシン）の選び方ガイド｜耐荷重・フレーム剛性・省スペース基準'
 description: '自宅用のぶら下がり健康器・チンニングマシン選びでチェックすべき支柱構造、床接地面積、身長に合わせたバー高さ調整とディップスバー有無を整理して解説します。'
 pubDate: '2026-10-13'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/wasai/cabinet/mk580x/imgrc0123145461.jpg?_ex=600x600
 genre: workout
 mediaType: machine

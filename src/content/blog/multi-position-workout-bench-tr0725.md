@@ -2,6 +2,7 @@
 title: TR0725マルチポジションベンチを自宅に導入すべき理由。解剖学的メリットとコスパを検証
 description: TR0725マルチポジションベンチの特徴を徹底解説。自宅で全身を効率的に鍛えたい初心者〜上級者向けに、限られたスペースで多様なトレーニングを実現する角度調整のメリットや選び方を詳しく紹介します。
 pubDate: '2026-07-25'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/ikeru-shop/cabinet/08744517/1.jpg?_ex=600x600
 genre: workout
 mediaType: machine

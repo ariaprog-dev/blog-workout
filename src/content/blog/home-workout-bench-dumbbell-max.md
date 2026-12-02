@@ -2,6 +2,7 @@
 title: 'なぜ今、トレーニングベンチ＋可変式ダンベルか？解剖学的メリットで宅トレ効果を最大化'
 description: 'ジム不要！自宅で効率的に全身を鍛えたいなら「トレーニングベンチ＋可変式ダンベル」が最適解。省スペースで本格的な筋トレ環境を構築し、効果を最大化する方法を解説。選び方やamazonのおすすめまで、あなたの疑問を解決します。'
 pubDate: '2026-07-11'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ikeru-shop/cabinet/08744544/08964855/set2.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

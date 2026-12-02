@@ -2,6 +2,7 @@
 title: 'アジャスタブルダンベル25は本当に必要？宅トレ効果を最大化する科学的根拠'
 description: 'アジャスタブルダンベル25は自宅筋トレに本当に必要？省スペースで重量調整可能な本製品の特徴や選び方を解説。メリット・デメリットやスペックを詳しくまとめています。'
 pubDate: '2026-08-14'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/lysin/cabinet/product4/fb32i_sku0001.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

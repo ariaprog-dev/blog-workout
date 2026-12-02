@@ -2,6 +2,7 @@
 title: PROIRONダンベルを宅トレで使う科学的理由！選ぶべき重量と効率化の秘訣
 description: 1kg〜10kgの幅広い重量展開とソフトコーティング加工・転がりにくいフラットデザインを採用したPROIRONダンベルセットについて、自宅での安全性、選び方、メリット・デメリットを解説します。
 pubDate: '2026-08-01'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f272078-takatsuki/cabinet/item/aoab/1/aoab137.jpg?_ex=600x600'
 genre: ダンベル・バーベル
 sidebarProducts:

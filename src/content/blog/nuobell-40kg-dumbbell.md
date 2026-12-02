@@ -2,6 +2,7 @@
 title: 宅トレの限界突破！NUOBELL 40kgが叶える漸進性過負荷と解剖学的成長
 description: NUOBELL可変式ダンベルのレビュー。宅トレの「スペース不足」「重量変更の手間」を解決し、自宅筋トレを本格化。わずか2本で幅広い重量をカバー、スムーズな切り替えを実現します。スペックやメリット・デメリットをAmazon情報と共に徹底解説。
 pubDate: '2026-07-07'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/lysin/cabinet/product3/flexbell_no1_01.jpg?_ex=600x600
 genre: workout
 mediaType: dumbbell

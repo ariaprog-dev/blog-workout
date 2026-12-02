@@ -2,6 +2,7 @@
 title: '【2026年最新】プロテインおすすめ人気ランキング4選を徹底比較！'
 description: 宅トレ・筋肥大をサポートするホエイプロテイン4選を徹底比較。エクスプロージョン、ザバス、VALX、Verifystのタンパク質含有率、コスト、溶けやすさ、WPCとWPIの選び分けまで、解剖学・栄養学のエビデンスに基づき解説します。
 pubDate: '2026-09-15'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/x-plosion/cabinet/yec/09841231/250630_wpcpl_s1.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'protein'

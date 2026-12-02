@@ -2,6 +2,7 @@
 title: '【2026年最新】EMS 腹筋ベルトおすすめ人気ランキング4選を徹底比較！'
 description: 'EMS 腹筋ベルトの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-25'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rise0828/cabinet/13650578/13661092/imgrc0376865444.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'gear'

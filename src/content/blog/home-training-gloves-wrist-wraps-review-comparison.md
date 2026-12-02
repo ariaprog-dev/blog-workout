@@ -2,6 +2,7 @@
 title: '手首の不安解消！宅トレグローブ選びで失敗しないための徹底比較'
 description: '宅トレ愛好家向けに、トレーニンググローブの選び方を解説。手首の保護とグリップ補助に役立つリストラップ付きグローブ（BODYMAKER等）の構造を解剖学的視点から整理し、用途別の比較ポイントをまとめました。'
 pubDate: '2026-09-10'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/bodymaker/cabinet/i/imgrc0083412535b.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'gear'

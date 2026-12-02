@@ -2,6 +2,7 @@
 title: トレーニングベルト比較｜留め具と体感
 description: マジックテープ式・ベルト穴式（1本/2本ピン）・レバーアクション式の留め具による締め心地や腹圧の返り、着脱性の体感差を比較解説。ゴールドジム（2種）・Schiek・VOLIX・GORILLA SQUADの5モデル仕様とサイズ計測基準も整理します。
 pubDate: '2026-11-21'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/goldsgym/cabinet/ggp/imgrc0116950039.jpg?_ex=600x600
 genre: workout
 mediaType: gear

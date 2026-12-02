@@ -2,6 +2,7 @@
 title: 'WASAI MK301YL懸垂マシンで始める宅トレ比較：自宅に合う一台の選び方'
 description: '宅トレに懸垂マシンを導入したい方へ。WASAI MK301YL系の軽量設計と安定性、サイズ・耐荷重スペックの特徴を整理し、省スペース性や活用法からどのような自宅環境に合うかを解説します。'
 pubDate: '2026-09-10'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/marketjapan/cabinet/12884245/imgrc0105240395.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'machine'

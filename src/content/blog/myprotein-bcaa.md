@@ -2,6 +2,7 @@
 title: MYPROTEIN BCAAは誰向け？科学的根拠で解き明かす宅トレ活用術
 description: MYPROTEIN BCAA 分岐鎖アミノ酸は、宅トレの質向上をサポートします。黄金比2:1:1で集中力とパフォーマンスの維持、運動後のコンディショニングを補助。豊富なフレーバーと費用対効果の高さが特徴で、効率的なボディメイクに貢献します。
 pubDate: '2026-08-31'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/act-online/cabinet/point/mp-wp-006.jpg?_ex=600x600
 genre: workout
 mediaType: protein

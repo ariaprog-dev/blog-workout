@@ -2,6 +2,7 @@
 title: '宅トレ進化の鍵！IROTEC可変ダンベル40KGで費用対効果を最大化'
 description: 'IROTEC 40KGラバーダンベルセットの特徴と活用法を徹底解説。宅トレの停滞期を打破し、1.25kg刻みの漸進性過負荷で効率的な筋力アップを目指す方に向け、解剖学的視点とコスト面から深掘りします。'
 pubDate: '2026-09-07'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/super-sports/cabinet/05511619/05511621/1x1_rd40.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

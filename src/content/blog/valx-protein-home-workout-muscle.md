@@ -2,6 +2,7 @@
 title: 'VALXホエイプロテインWPCの特徴と評価！味・溶けやすさ・WPC/WPI比較を徹底検証'
 description: 山本義徳氏監修のVALXホエイプロテインWPCについて、公式栄養成分、フレーバー別の味わい傾向、溶解性、WPCとWPIの選択基準などを客観的に解説します。トレーニング後の栄養補給を検討している方へ。
 pubDate: '2026-07-05'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/f122262-futtsu/cabinet/main/06271849/11937784/imgrc0098806475.jpg?_ex=600x600'
 genre: 'プロテイン'
 featured: true

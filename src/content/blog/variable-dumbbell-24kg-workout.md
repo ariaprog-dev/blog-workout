@@ -2,6 +2,7 @@
 title: '【時短×筋肥大】可変式ダンベル24kgの実践活用術！瞬時重量変更を活かすドロップセット＆宅トレメニュー'
 description: '可変式ダンベル24kgの真価は「2秒での重量変更」にあり！瞬時重量変更を活かしたドロップセット・スーパーセットのやり方から、部位別の時短・筋肥大メニュー、セット間のインターバル最適化まで徹底解説します。'
 pubDate: '2026-07-28'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/esports/cabinet/9651/9651513090034.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

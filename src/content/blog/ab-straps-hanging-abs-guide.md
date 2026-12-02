@@ -2,6 +2,7 @@
 title: 'アブストラップ（懸垂腹筋）の選び方ガイド｜ベルト耐荷重とパッド厚のチェック基準'
 description: アブストラップ（懸垂腹筋ストラップ）の選び方と製品比較を解説。各製品の違い、メリット・デメリット、安全な使用方法を網羅的に紹介し、効果的な腹筋トレーニングをサポートします。
 pubDate: '2026-09-26'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/apiness/cabinet/13325447/13325448/imgrc0113646780.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'machine'

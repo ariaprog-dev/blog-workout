@@ -2,6 +2,7 @@
 title: アルインコ FA221Yの真価。解剖学で解き明かす3WAYベンチの宅トレ活用法
 description: アルインコのアジャスタブルベンチ「FA221Y」（耐荷重120kg・背面7段階／座面3段階・折りたたみ収納対応）の公式仕様と、大胸筋上部・中部・体幹を狙う解剖学的な活用法を詳しく解説します。
 pubDate: '2026-07-05'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/uptown/cabinet/100000-8/104207.jpg?_ex=600x600
 genre: workout
 mediaType: machine

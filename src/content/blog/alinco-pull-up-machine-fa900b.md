@@ -2,6 +2,7 @@
 title: 'ALINCO FA900Bを自宅に導入すべき理由。懸垂の解剖学的メリットと価格を検証'
 description: 'ALINCO 懸垂マシン FA900Bで自宅が本格ジムに！ぶら下がり・懸垂・全身運動に対応し、高さ調節で家族利用も可能。安定設計で初心者も扱いやすく、背中ケアや姿勢維持をサポートする宅トレ解説。'
 pubDate: '2026-08-30'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/nafco/cabinet/item317/n20048716_1.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'machine'

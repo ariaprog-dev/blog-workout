@@ -2,6 +2,7 @@
 title: プロテイン WPC エクスプロージョン 3kgを飲むべき理由。宅トレの成果を最大化する栄養戦略
 description: 宅トレ初心者のプロテイン選びに！エクスプロージョン プロテイン WPC 3kgのスペックと特徴を徹底解説。高コスパで溶けやすいWPCプロテインの選び方やメリット・注意点をわかりやすく紹介します。
 pubDate: '2026-07-29'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/x-plosion/cabinet/yec/09841537/2607_wlfflcp-co.jpg?_ex=600x600
 genre: workout
 mediaType: protein

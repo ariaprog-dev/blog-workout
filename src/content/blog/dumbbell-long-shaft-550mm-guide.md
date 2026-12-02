@@ -2,6 +2,7 @@
 title: ダンベル550mmロングシャフト比較｜28mm規格
 description: プレート式ダンベルを高重量化するロングシャフト（450mm・550mm・650mm）の選び方を解説。IROTEC・WILD FIT・GronGの仕様比較、28mm/50mm穴径互換、ハの字フォームでの干渉対策を整理します。
 pubDate: '2026-11-21'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/super-sports/cabinet/newitem2023/09699798/sds5520231013.jpg?_ex=600x600
 genre: workout
 mediaType: dumbbell

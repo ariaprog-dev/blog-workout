@@ -2,6 +2,7 @@
 title: '【2026年最新】懸垂マシン ぶら下がり健康器おすすめ人気ランキング4選を徹底比較！'
 description: '宅トレで逆三角形の背中を作る懸垂マシン（チンニングスタンド・ぶら下がり健康器）おすすめ人気ランキング4選を徹底比較！STEADY ST115、WASAI MK301YL等の耐荷重、土台の安定性、パイプ肉厚、設置寸法から床保護対策まで完全解説。'
 pubDate: '2026-10-02'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/wasai/cabinet/05926486/imgrc0109728117.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'machine'

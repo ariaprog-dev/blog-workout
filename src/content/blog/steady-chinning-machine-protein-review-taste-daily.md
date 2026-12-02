@@ -2,6 +2,7 @@
 title: 'STEADY懸垂マシンと極める宅トレ！きなこプロテインで成果を最大化'
 description: 'STEADYの頑丈な懸垂マシンで背中を鍛え、付属のきなこ風味完全栄養プロテインで栄養補給。宅トレを加速させる、味と継続性にこだわったプロテインのリアルな感想を深掘りします。'
 pubDate: '2026-09-12'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tkms/cabinet/fitness/st115/241204_thumb.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'protein'

@@ -2,6 +2,7 @@
 title: 'ゴールドスタンダードプレワークアウトを本音でレビュー！味と継続性で宅トレが変わる'
 description: 'ゴールドスタンダード プレワークアウトのブルーベリーレモネード味を宅トレ愛好家が本音レビュー。溶けやすさ、味の評価、継続のしやすさに焦点を当て、毎日のトレーニングの質を高める秘訣を徹底解説します。'
 pubDate: '2026-09-14'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/iherb-official/cabinet/mail/231209/20267016_01.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'supplement'

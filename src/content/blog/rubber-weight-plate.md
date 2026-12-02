@@ -2,6 +2,7 @@
 title: 【宅トレ進化論】大手ジム採用ラバープレートが解剖学的負荷を最大化する科学的根拠
 description: 大手ジム採用ラバープレートを！自宅でのバーベルトレーニングの床衝撃・騒音問題を解決。初心者も安心の本格トレーニング環境を構築するメリット・デメリット、Amazonでの選び方を徹底解説。
 pubDate: '2026-07-10'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/fitness-item-center/cabinet/11733927/11733953/imgrc0107751888.jpg?_ex=600x600
 genre: workout
 mediaType: dumbbell

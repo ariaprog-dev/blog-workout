@@ -2,6 +2,7 @@
 title: 'コンパクトダンベルセットの選び方ガイド｜収納性・重量刻み・コーティング素材比較'
 description: '省スペースで使いやすいコンパクトダンベルセットの選定ポイントを解説。可変式と固定式の違い、静音ラバー・ネオプレン素材の床保護性能を目的別に比較します。'
 pubDate: '2026-09-20'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/h2brothers/cabinet/fitness/danberu-80kgns2.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

@@ -2,6 +2,7 @@
 title: '宅トレ初心者の停滞期に効く！アームバーで上腕を賢く鍛える'
 description: '宅トレで上腕や胸の停滞期に悩む初心者へ。アームバー エキスパンダー 22cmの科学的効果とリアルな使い勝手を解説。省スペースで効率的な筋トレを実現します。'
 pubDate: '2026-09-05'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/naocyame/cabinet/13177744/13177748/imgrc0142174359.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'gear'

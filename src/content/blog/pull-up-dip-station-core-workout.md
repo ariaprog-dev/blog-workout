@@ -2,6 +2,7 @@
 title: '【自重上半身トレの核】多機能懸垂マシン（チンニングスタンド）徹底比較！逆三角形の背中を作る選び方と活用法'
 description: '「自宅でジム並みの逆三角形ボディを作りたい！」多機能懸垂マシンの土台安定性、チンニング・ディップスの解剖学的効果、部屋の天井高・設置スペースの注意点まで、後悔しない選び方を徹底解説します。'
 pubDate: '2026-07-15'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/alice-zk/cabinet/d/de025.jpg?_ex=600x600'
 genre: 'workout'
 featured: true

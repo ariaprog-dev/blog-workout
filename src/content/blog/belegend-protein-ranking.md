@@ -2,6 +2,7 @@
 title: '【2026年最新】ビーレジェンド プロテイン おすすめ人気ランキング3選を徹底比較！'
 description: ビーレジェンド プロテインの選び方と人気商品を比較。各製品の特徴や適したユーザーを解説し、目的に合ったプロテイン選びをサポートします。
 pubDate: '2026-10-05'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/realstyle4u/cabinet/shouhin/bljc07ap1_line.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'protein'

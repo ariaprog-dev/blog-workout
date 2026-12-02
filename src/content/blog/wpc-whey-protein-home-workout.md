@@ -2,6 +2,7 @@
 title: WPC 100%ナチュラルホエイプロテインは宅トレに必須か？解剖学から筋肉合成を検証
 description: 宅トレ初心者向けWPCプロテインの特徴を解説。効率的な筋肉成長とトレーニング後のコンディショニングをサポート。選び方、メリット・デメリット、スペックを網羅的に紹介します。
 pubDate: '2026-07-12'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/x-plosion/cabinet/yec/09841231/imgrc0087927555.jpg?_ex=600x600
 genre: workout
 mediaType: protein

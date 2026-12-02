@@ -2,6 +2,7 @@
 title: '【バーベルシャフト 180cm】人気モデル徹底比較！耐荷重と失敗しない選び方'
 description: 'バーベルシャフト 180cmの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-07'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/bodymaker/cabinet/b/bs_01.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

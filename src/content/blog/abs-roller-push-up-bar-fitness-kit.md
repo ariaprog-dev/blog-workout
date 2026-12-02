@@ -2,6 +2,7 @@
 title: 腹筋ローラー＆プッシュアップバーの真価。効率的な上半身トレと解剖学的効果を検証
 description: 自宅トレの効果に悩む方へ。「腹筋ローラー＆プッシュアップバー」セットのトレーニング特性や具体的なメリット・デメリット、継続しやすい使い方を解説します。
 pubDate: '2026-07-24'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/caraz2/cabinet/ss/yg-fr.jpg?_ex=600x600
 genre: workout
 mediaType: gear

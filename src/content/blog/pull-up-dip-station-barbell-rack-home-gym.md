@@ -2,6 +2,7 @@
 title: '【背中トレ＆姿勢改善】ぶら下がり健康器の真価！1回も懸垂ができない人から始める広背筋アプローチ'
 description: '「懸垂が1回もできない」「背中トレで腰や肩を痛めそう」という方へ。ぶら下がり健康器を使った広背筋ストレッチ、猫背・肩こり改善、足つき懸垂からのステップアップ法まで、自宅でできる姿勢改善＆背中メイクを徹底解説します。'
 pubDate: '2026-07-23'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/body-link-irotecpro/cabinet/detail/mb-cxm-n/mb-cxm-n.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'machine'

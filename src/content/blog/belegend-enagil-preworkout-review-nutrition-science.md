@@ -2,6 +2,7 @@
 title: 'ビーレジェンド エナギルで覚醒！宅トレ進化を栄養学で解剖'
 description: 'ビーレジェンド エナギル プレワークアウトを徹底レビュー。ベータアラニン、カフェイン、アルギニン、シトルリンが宅トレのパフォーマンスをどう高めるのか、その科学的根拠と摂取タイミングを解説します。'
 pubDate: '2026-09-13'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/realstyle4u/cabinet/shouhin/blwo03as1_line.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'supplement'

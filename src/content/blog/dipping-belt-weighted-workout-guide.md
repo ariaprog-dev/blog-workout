@@ -2,6 +2,7 @@
 title: 'ディッピングベルト（自重加重用）の選び方ガイド｜懸垂・ディップス負荷を高める素材とチェーン基準'
 description: '懸垂・ディップスにプレート負荷を加えるディッピングベルトの選び方を解説。チェーン長・バックル強度・腰当てパッドの保護性能別に失敗しないポイントを整理します。'
 pubDate: '2026-09-28'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/hummingbird2022/cabinet/nankinjo/09995469/01.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'machine'

@@ -2,6 +2,7 @@
 title: 'HMB MAX pro 432粒 vs HMB 100,000mg 徹底比較！成分量とコスパで選ぶならどっち？'
 description: 'HMB サプリメントの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-09-16'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/starlabosupli/cabinet/07308594/05_hmb_thum_240426.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'supplement'

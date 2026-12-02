@@ -2,6 +2,7 @@
 title: STEADY 多機能トレーニングベンチ（ST123系）は宅トレ必須か？筋肥大を促す解剖学的メリット
 description: STEADYの折りたたみ多機能トレーニングベンチ（耐荷重300kg〜330kgクラス／ST123系）の角度調整・フレーム安定性・サイズ仕様と、自宅トレーニングを効率化する活用法を解説します。
 pubDate: '2026-08-05'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/tkms/cabinet/12855415/13042862/260918_st123_thumb.jpg?_ex=600x600
 genre: workout
 mediaType: machine

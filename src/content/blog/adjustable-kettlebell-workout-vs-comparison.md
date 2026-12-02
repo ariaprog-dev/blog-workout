@@ -2,6 +2,7 @@
 title: 'ケトルベル 注水式 可変式ケトルベル vs AXIS FIT 可変式ケトルベル 2kg-20kg 徹底比較！どっちを選ぶべき？'
 description: '可変式ケトルベル 筋トレ 自宅の選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-22'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/a-and-d1212/cabinet/11609916/hl001.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

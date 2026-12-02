@@ -2,6 +2,7 @@
 title: '運動習慣と食事管理を支える「スピードシェイプ® フォーメン シュット」成分と継続性の解説'
 description: '忙しい男性向けの栄養補助サプリ「スピードシェイプ® フォーメン シュット」について、公式原材料（米黒酢粉末・L-カルニチン・クレアチン・マカ・ガラナ等）の特徴と、運動・食事管理と組み合わせた継続のコツを解説します。'
 pubDate: '2026-09-17'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/originentalspa-shop/cabinet/13852753/imgrc0135457920.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'supplement'

@@ -2,6 +2,7 @@
 title: 10mm/15mm「幅広ヨガマット」を自宅トレに導入すべき理由！解剖学的安定と筋効率。
 description: 宅トレ時の膝・肘の痛み、階下への振動にお悩みですか？厚さ10mm・15mmのトレーニングマットが解決策。関節を保護し集中できる環境を選び方・スペック・レビューを解説。(117文字)
 pubDate: '2026-07-06'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/maxshare/cabinet/master/1st/max-a09809.jpg?_ex=600x600
 genre: workout
 mediaType: gear

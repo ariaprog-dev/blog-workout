@@ -2,6 +2,7 @@
 title: クレアチン選び方｜純度・認証・1g単価比較
 description: クレアチンモノハイドレートの選び方を客観スペックで整理。リミテスト・ザプロ・DNS・ゴールドジム（クレアピュア）の容量・1g単価・認証の違いと摂取目安・水分補給の基本を解説します。
 pubDate: '2026-11-21'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/limitest/cabinet/campaign/point10/71000302-p10.jpg?_ex=600x600
 genre: workout
 mediaType: supplement

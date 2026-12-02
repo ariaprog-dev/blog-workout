@@ -2,6 +2,7 @@
 title: 'FIXIT プロテインの選び方ガイド｜WPC・WPI・ソイの違いと無添加設計の特徴'
 description: '国内ブランドFIXITプロテインのラインナップを比較解説。WPC・WPI・ソイ別のタンパク含有率、人工甘味料不使用フレーバーや溶けやすさの選び方をまとめます。'
 pubDate: '2026-10-04'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/import-garden/cabinet/fixit/thinksimplewpi/thumbnails/imgrc0114677838.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'protein'

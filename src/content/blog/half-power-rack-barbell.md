@@ -2,6 +2,7 @@
 title: ハーフラックで宅トレ限界突破！解剖学的安全と高負荷を両立する理由
 description: 「ハーフラックで宅トレ」を検討中？ダンベルでは物足りない高重量トレーニングも、自宅で安全に実現します。ハーフラックのレビューとスペックを徹底解説。Amazonでの購入を考えている方も必見！本格的な筋力アップを目指すあなたの不安を解消します。
 pubDate: '2026-08-13'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/super-sports/cabinet/fmpbg/imgrc0065532620.jpg?_ex=600x600
 genre: workout
 mediaType: dumbbell

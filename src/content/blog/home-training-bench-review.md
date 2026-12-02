@@ -2,6 +2,7 @@
 title: '宅トレを格上げ！多機能ベンチで解剖学に基づいた効果的な筋トレを'
 description: '自宅トレーニングの質を高める3WAYトレーニングベンチ（BW-DC04等／耐荷重300kgクラス）について、解剖学的視点から角度調整の重要性、省スペース設計、選び方と仕様比較を詳しく解説します。'
 pubDate: '2026-09-06'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/marketjapan/cabinet/12514151/bw-dc04_thumbi.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'machine'

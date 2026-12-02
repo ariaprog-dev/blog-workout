@@ -2,6 +2,7 @@
 title: 停滞期打破！ダンベルプレートが宅トレの筋肥大効率を最大化する解剖学的根拠
 description: 宅トレの停滞期打破に役立つ「ダンベル・バーベル用追加プレート」の活用法を徹底解説。自宅で効率的な負荷調整ができる可変式プレートセットのスペック、選び方、メリット・デメリットをまとめました。
 pubDate: '2026-08-07'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/maxshare/cabinet/master/1st/a15196.jpg?_ex=600x600
 genre: workout
 mediaType: dumbbell

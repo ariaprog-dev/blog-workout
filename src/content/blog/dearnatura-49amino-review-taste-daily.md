@@ -2,6 +2,7 @@
 title: '宅トレ愛好家が選ぶ！ディアナチュラ49種アミノで毎日を最適化する戦略'
 description: 宅トレの継続をサポートするディアナチュラ49種アミノ。豊富な栄養素が、忙しい日々におけるコンディショニング維持にどのように役立つのか、その特徴と活用法を解説します。
 pubDate: '2026-09-19'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/823/4946842639823.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'supplement'

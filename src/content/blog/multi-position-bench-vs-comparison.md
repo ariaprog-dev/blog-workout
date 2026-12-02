@@ -2,6 +2,7 @@
 title: '【マルチポジションベンチ】耐荷重300kg高重量モデル徹底比較！角度調整と安定性の違い'
 description: '宅トレの質を大きく変えるマルチポジションベンチ（インクラインベンチ）徹底比較！LEADING EDGE LE-B80シリーズ、IROTEC、格安3WAYモデルの耐荷重300kg剛性、背もたれ・座面の角度調整段階、シートの隙間、折りたたみ収納性まで解剖学に基づき完全解説。'
 pubDate: '2026-10-12'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/super-sports/cabinet/05511619/05511627/13475530/imgrc0149195552.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

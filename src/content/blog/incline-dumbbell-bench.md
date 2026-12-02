@@ -2,6 +2,7 @@
 title: インクラインベンチが自宅に必須な理由。胸筋上部を”効かせる”解剖学
 description: 自宅で「胸筋上部」を鍛えたい宅トレーニー必見！インクラインベンチが自宅に必須な理由を徹底解説。効率的に胸板を厚くし、大胸筋のセパレーションを明確にする方法を紹介。手に入れ、自宅トレの質を高めよう。
 pubDate: '2026-08-06'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/ikeru-shop/cabinet/08744517/imgrc0133982554.jpg?_ex=600x600
 genre: workout
 mediaType: dumbbell

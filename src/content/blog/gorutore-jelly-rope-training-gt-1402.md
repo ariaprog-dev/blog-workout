@@ -2,6 +2,7 @@
 title: ごるとれジェリーロープGT-1402効果検証。自宅ストレッチと解剖学的アプローチ
 description: 宅トレの停滞期・刺激不足に悩んでいませんか？ごるとれジェリーロープGT-1402の活用法と構造を徹底検証。低負荷で関節に配慮しつつ全身へ効果的に刺激を与える特性や、メリット・デメリットを解説します。
 pubDate: '2026-07-21'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/nankai-golf/cabinet/01653182/asahi/gt1402s-main.jpg?_ex=600x600
 genre: workout
 mediaType: gear

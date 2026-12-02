@@ -2,6 +2,7 @@
 title: ミズノ ダンベルボールは「使える」？宅トレ効果を解剖学的に深掘り！
 description: ミズノ ダンベルボールは宅トレの強い味方！マンションでも静かで省スペース、怪我の不安なく効果的に鍛えられます。その実力は？実際のレビューとスペックを徹底解説。Amazonで購入可能。
 pubDate: '2026-07-30'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mizunoshop/cabinet/goods/1023/sh_c3jhi90449.jpg?_ex=600x600
 genre: workout
 mediaType: dumbbell

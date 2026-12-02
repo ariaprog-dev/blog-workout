@@ -2,6 +2,7 @@
 title: 'プッシュアップバー（腕立て伏せ用）の選び方ガイド｜手首保護角度と滑り止め構造を比較'
 description: '大胸筋の可動域を広げるプッシュアップバーの選定基準を解説。傾斜グリップ・S字型・金属フレームなど形状別のメリットと床の傷防止ポイントを比較します。'
 pubDate: '2026-10-20'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/tcconlineshop/cabinet/08713212/compass1639992764.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'gear'

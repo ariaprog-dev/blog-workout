@@ -2,6 +2,7 @@
 title: '【手首・腰を守る】肘当て付き4輪腹筋ローラーの真価！プランク姿勢で体幹深部を鍛える科学'
 description: '「腹筋ローラーで手首や腰を痛めた経験がある」という方へ。肘当てプレート（エルボーレスト）と膝マットを搭載した4輪腹筋ローラーを徹底解説。プランク姿勢を維持したまま腹横筋・腹直筋へ安全に負荷をかける方法をまとめました。'
 pubDate: '2026-08-15'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/merach/cabinet/2366/2366-1.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'gear'

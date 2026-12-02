@@ -2,6 +2,7 @@
 title: '【サイズ＆味比較】VALXホエイプロテインは1kgと420gどっちが買い？人気フレーバーとコスパ徹底検証'
 description: VALXホエイプロテインの購入を検討する際、420gと1kgのサイズ選び、人気フレーバー（チョコレート・ベリー・カフェオレ等）の風味、そして1回あたりの継続性について比較検証します。
 pubDate: '2026-08-03'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/valx/cabinet/tmb/friend_tmb/wpc_set_1kg.jpg?_ex=600x600'
 genre: プロテイン
 sidebarProducts:

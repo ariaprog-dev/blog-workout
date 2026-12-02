@@ -2,6 +2,7 @@
 title: トレーニングボード解体新書！多機能プッシュアップボードで胸・肩・体幹を鍛えるメカニズム
 description: 多機能プッシュアップボードで自宅トレの刺激を多角化！大胸筋・上腕三頭筋・三角筋を狙って手首負担を抑え、正しいフォームで効率よく鍛える選び方と使い方を徹底解説します。
 pubDate: '2026-07-05'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyone/cabinet/mainpic01/pushupbar-01-5.jpg?_ex=600x600
 genre: workout
 mediaType: gear

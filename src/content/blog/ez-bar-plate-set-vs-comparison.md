@@ -2,6 +2,7 @@
 title: 'オリンピック EZバー vs RITFIT オリンピックWバーセット 徹底比較！どっちを選ぶべき？'
 description: 'EZバー プレートセットの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-09-18'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/ritfit/cabinet/product/wolmpicbarset/wolmpicbarset017.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

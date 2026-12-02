@@ -2,6 +2,7 @@
 title: '【実機検証】LEADING EDGE可変式ダンベルLE-AD24の実力！フレックスベルや他社製との違いを徹底比較'
 description: '人気フィットネスブランドLEADING EDGEの可変式ダンベル「LE-AD24」を徹底レビュー。ダイヤル操作のスムーズさ、台座の安定性、フレックスベルや安価モデルとの違い、実際の耐久性まで詳しく解説します。'
 pubDate: '2026-09-01'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/esports/cabinet/9221/9221510090002.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'

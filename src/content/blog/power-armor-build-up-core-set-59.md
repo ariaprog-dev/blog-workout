@@ -2,6 +2,7 @@
 title: POWER ARMOR ビルドアップコアセット59は宅トレ最適解か？解剖学的効果を検証！
 description: POWER ARMORのレビューとスペックを徹底解説！自宅での精密な負荷調整と卓越した安定性を両立し、トレーニングの質を向上。中級者以上のトレーニーに適した設計や活用法を検証します。
 pubDate: '2026-08-11'
+updatedDate: '2026-12-02'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/proshopjapan/cabinet/08163909/08339159/imgrc0097446424.jpg?_ex=600x600
 genre: workout
 mediaType: gear

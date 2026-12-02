@@ -2,6 +2,7 @@
 title: '宅トレ効率激変！MRG可変式ダンベルで毎日が変わる'
 description: '自宅トレの質と効率を最大化するMRG可変式ダンベル60kgを徹底レビュー。ダイヤル式で重量変更がスムーズ、省スペースで全身を鍛える具体的な活用法とメリットを解説します。'
 pubDate: '2026-09-02'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/motions/cabinet/md/md-24-40_tum_1.jpg?_ex=600x600'
 genre: 'workout'
 mediaType: 'dumbbell'
