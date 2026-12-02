@@ -430,10 +430,22 @@ const relatedPosts = Array.from(
 				text-align: left;
 				transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 			}
+			.sidebar-widget a.sidebar-product-card {
+				display: block;
+				text-decoration: none;
+				color: inherit;
+				font-weight: normal;
+			}
+			.sidebar-widget a.sidebar-product-card:hover {
+				text-decoration: none;
+			}
 			.sidebar-product-card:hover {
 				transform: translateY(-2px);
 				box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.06);
 				border-color: #e2e8f0;
+			}
+			.sidebar-product-card:hover .sidebar-product-title-link {
+				color: var(--accent);
 			}
 			.sidebar-product-image-link {
 				display: block;
@@ -526,7 +538,14 @@ const relatedPosts = Array.from(
 					align-self: stretch;
 				}
 				.sidebar {
-					display: none;
+					display: block;
+					width: 100%;
+					max-width: 100%;
+					margin-top: 2rem;
+				}
+				.sidebar-sticky {
+					position: static;
+					top: auto;
 				}
 				.title h1 {
 					font-size: 1.8rem;
@@ -1695,42 +1714,6 @@ const relatedPosts = Array.from(
 							</section>
 						)}
 
-						<!-- モバイル用関連商品表示セクション（読後離脱前に配置） -->
-						{products && products.length > 0 && (
-							<section class="mobile-related-products" aria-label="紹介・関連アイテム">
-								<h3 class="mobile-section-title">紹介・関連アイテム</h3>
-								<div class="mobile-products-grid">
-									{products.map((prod) => {
-										const isRakuten = prod.url && prod.url.includes('rakuten');
-										return (
-											<div class="mobile-product-card">
-												<span class="ad-label">PR</span>
-												{prod.imageUrl && (
-													<a href={prod.url} target="_blank" rel="sponsored noopener noreferrer" class="mobile-product-image-link">
-														<img src={prod.imageUrl} alt={prod.title} class="mobile-product-image" loading="lazy" />
-													</a>
-												)}
-												<div class="mobile-product-info">
-													<span class={`mobile-platform-badge ${isRakuten ? 'mobile-platform-rakuten' : 'mobile-platform-dmm'}`}>
-														{isRakuten ? '楽天市場' : 'ショップ公式'}
-													</span>
-													<a href={prod.url} target="_blank" rel="sponsored noopener noreferrer" class="mobile-product-title-link">
-														{prod.title}
-													</a>
-													{prod.price && (
-														<div class="mobile-product-price">{prod.price.toLocaleString()}円</div>
-													)}
-													<a href={prod.url} target="_blank" rel="sponsored noopener noreferrer" class="mobile-banner-button">
-														{prod.microCopy || '詳細を見る'}
-													</a>
-												</div>
-											</div>
-										);
-									})}
-								</div>
-							</section>
-						)}
-
 						<!-- 関連記事カードセクション -->
 						{relatedPosts && relatedPosts.length > 0 && (
 							<section class="related-articles-section">
@@ -1816,24 +1799,24 @@ const relatedPosts = Array.from(
 						<div class="sidebar-widget ad-widget">
 							<div class="ad-label">SPONSORED</div>
 							{products && products.length > 0 && (
-								<div class="sidebar-product-card">
+								<a href={products[0].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-card">
 									{products[0].imageUrl && (
-										<a href={products[0].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-image-link">
+										<span class="sidebar-product-image-link">
 											<img src={products[0].imageUrl} alt={products[0].title} class="sidebar-product-image" />
-										</a>
+										</span>
 									)}
-									<a href={products[0].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-title-link">
+									<span class="sidebar-product-title-link">
 										{products[0].title}
-									</a>
+									</span>
 									{products[0].price && (
 										<div class="sidebar-product-price">
 											{products[0].price.toLocaleString()}円
 										</div>
 									)}
-									<a class="banner-button" href={products[0].url} target="_blank" rel="sponsored noopener noreferrer">
+									<span class="banner-button">
 										{products[0].microCopy || '詳細を見る'}
-									</a>
-								</div>
+									</span>
+								</a>
 							)}
 						</div>
 
@@ -1861,24 +1844,24 @@ const relatedPosts = Array.from(
 						{products && products.length > 1 && (
 						<div class="sidebar-widget ad-widget">
 							<div class="ad-label">SPONSORED</div>
-								<div class="sidebar-product-card">
+								<a href={products[1].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-card">
 									{products[1].imageUrl && (
-										<a href={products[1].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-image-link">
+										<span class="sidebar-product-image-link">
 											<img src={products[1].imageUrl} alt={products[1].title} class="sidebar-product-image" />
-										</a>
+										</span>
 									)}
-									<a href={products[1].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-title-link">
+									<span class="sidebar-product-title-link">
 										{products[1].title}
-									</a>
+									</span>
 									{products[1].price && (
 										<div class="sidebar-product-price">
 											{products[1].price.toLocaleString()}円
 										</div>
 									)}
-									<a class="banner-button" href={products[1].url} target="_blank" rel="sponsored noopener noreferrer">
+									<span class="banner-button">
 										{products[1].microCopy || '詳細を見る'}
-									</a>
-								</div>
+									</span>
+								</a>
 						</div>
 						)}
 
@@ -1886,24 +1869,24 @@ const relatedPosts = Array.from(
 						{products && products.length > 2 && (
 						<div class="sidebar-widget ad-widget">
 							<div class="ad-label">SPONSORED</div>
-								<div class="sidebar-product-card">
+								<a href={products[2].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-card">
 									{products[2].imageUrl && (
-										<a href={products[2].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-image-link">
+										<span class="sidebar-product-image-link">
 											<img src={products[2].imageUrl} alt={products[2].title} class="sidebar-product-image" />
-										</a>
+										</span>
 									)}
-									<a href={products[2].url} target="_blank" rel="sponsored noopener noreferrer" class="sidebar-product-title-link">
+									<span class="sidebar-product-title-link">
 										{products[2].title}
-									</a>
+									</span>
 									{products[2].price && (
 										<div class="sidebar-product-price">
 											{products[2].price.toLocaleString()}円
 										</div>
 									)}
-									<a class="banner-button" href={products[2].url} target="_blank" rel="sponsored noopener noreferrer">
+									<span class="banner-button">
 										{products[2].microCopy || '詳細を見る'}
-									</a>
-								</div>
+									</span>
+								</a>
 						</div>
 						)}
 						</div>
