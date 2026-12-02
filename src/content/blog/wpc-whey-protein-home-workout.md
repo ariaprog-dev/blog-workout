@@ -215,7 +215,7 @@ WPCは継続的なトレーニングと適切な栄養補給の組み合わせ�
 
 本記事が、自宅での体づくりを加速させるWPC選びの一助となれば幸いです。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/whey-protein-wpc-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ホエイプロテイン WPCおすすめ人気ランキング4選を徹底比較！</a> ／ <a href="/blog/fixit-protein-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">FIXIT プロテインの選び方ガイド｜WPC・WPI・ソイの違いと無添加設計の特徴</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/whey-protein-wpc-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ホエイプロテイン（WPC）4選比較｜1杯コスパ・溶けやすさ・味で選ぶ定番モデル</a> ／ <a href="/blog/workout-protein-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">宅トレ向けプロテイン4選比較｜目的別（筋肥大・コスパ・味）の選び方ガイド</a> ／ <a href="/blog/fixit-protein-guide/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">FIXIT プロテインの選び方ガイド｜WPC・WPI・ソイの違いと無添加設計の特徴</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #16a34a; border-radius: 8px; background: #f0fdf4; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>エクスプロージョン 100%ナチュラルホエイプロテイン WPC</strong></div>
