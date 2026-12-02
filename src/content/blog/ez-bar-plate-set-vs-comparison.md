@@ -180,6 +180,12 @@ EZバーの導入は、腕のトレーニング効率と安全性を高める上
 *   <strong>細かな重量調整で停滞期を打破したい人</strong>: 0.5kg刻みのプレートで、漸進性過負荷の原則を忠実に実践し、着実に筋力向上を目指したい人に最適です。
 *   <strong>長く使える高品質な器具に投資したい人</strong>: 初期費用はかかるものの、高い耐久性と機能性で、買い替えの手間なく長く愛用したいと考える方に。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">CLOUD GYM 公式オンラインパーソナル</span></div>
+<p class="official-ad-desc">遺伝子検査×専属トレーナーによる自宅向けマンツーマン指導の無料体験を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+4CL0VM+4RUO+5YJRM" target="_blank" rel="sponsored noopener noreferrer">CLOUD GYM公式を見る</a>
+</div>
+
 ## よくある質問
 
 ### Q1: EZバーはストレートバーより効果的ですか？

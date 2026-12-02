@@ -20,6 +20,14 @@ sidebarProducts:
   imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/lumina88/cabinet/ty-08/main/1.jpg?_ex=600x600
   microCopy: 詳細を見る
 ---
+
+
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">CLOUD GYM 公式オンラインパーソナル</span></div>
+<p class="official-ad-desc">遺伝子検査×専属トレーナーによる自宅向けマンツーマン指導の無料体験を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+4CL0VM+4RUO+5YJRM" target="_blank" rel="sponsored noopener noreferrer">CLOUD GYM公式を見る</a>
+</div>
+
 ### よくある質問
 
 <strong>Q1: 腹筋ローラーを使うと腰を痛めやすいと聞きますが、初心者でも安全に使えますか？</strong>

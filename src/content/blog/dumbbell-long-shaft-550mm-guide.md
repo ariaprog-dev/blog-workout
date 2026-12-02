@@ -163,6 +163,12 @@ sidebarProducts:
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/guide/home-gym/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">自宅機材｜ダンベル・300kgベンチの選び方</a> ／ <a href="/blog/dumbbell-barbell-plates/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ダンベルプレート増設の解剖学的根拠</a> ／ <a href="/blog/rubber-weight-plate/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ラバープレートの特徴と選び方</a> ／ <a href="/blog/ez-bar-plate-set-vs-comparison/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">オリンピックEZバー・Wバー比較</a></p>
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">CLOUD GYM 公式オンラインパーソナル</span></div>
+<p class="official-ad-desc">遺伝子検査×専属トレーナーによる自宅向けマンツーマン指導の無料体験を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+4CL0VM+4RUO+5YJRM" target="_blank" rel="sponsored noopener noreferrer">CLOUD GYM公式を見る</a>
+</div>
+
 ## よくある質問
 
 <strong>Q1: 550mmなどのロングシャフトはチェストプレスで左右がぶつかりませんか？</strong>

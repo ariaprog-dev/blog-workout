@@ -268,6 +268,12 @@ BoDYLINKのケーブルクロスマシンは、<strong>家庭用ながら業務�
 
 少しずつでも負荷を上げていくことが、筋肥大には不可欠です。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">KENSUI 公式ストア（TEDDY WORKS）</span></div>
+<p class="official-ad-desc">省スペースで設置できる日本製懸垂マシン「KENSUI」の仕様・設置条件を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+59BV5E+4XX0+5Z6WX" target="_blank" rel="sponsored noopener noreferrer">KENSUI公式を見る</a>
+</div>
+
 ### よくある質問
 
 <strong>Q1: 自重が持ち上がらない初心者でも大丈夫ですか？</strong>

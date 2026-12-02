@@ -129,6 +129,12 @@ sidebarProducts:
 3. <strong>低重量時の本体サイズ（サイドダイヤル式の注意点）</strong>:
    サイドダイヤル式の従来モデルは、2kgに設定しても全体のシャフト長が40cm以上あるため、サイドレイズ等の種目で身体に干渉しやすい欠点があります。この取り回しを重視する場合は、重量に合わせて全長が伸縮するフレックスベルタイプが推奨されます。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">CLOUD GYM 公式オンラインパーソナル</span></div>
+<p class="official-ad-desc">遺伝子検査×専属トレーナーによる自宅向けマンツーマン指導の無料体験を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+4CL0VM+4RUO+5YJRM" target="_blank" rel="sponsored noopener noreferrer">CLOUD GYM公式を見る</a>
+</div>
+
 ## まとめ：1年後の身体を見据えた後悔のない選択
 
 可変式ダンベルは、自宅にいながらジム並みの本格的な漸進性過負荷を可能にする、<strong>宅トレにおける最高の自己投資</strong>です。

@@ -230,6 +230,12 @@ IROTECの約122cmワイドグリップとローレット加工は、ベンチプ
 
 最終的には、あなたの「どんなトレーニングをしたいか」「どこまで重量を伸ばしたいか」「予算はどれくらいか」という三つの要素で判断が分かれます。この比較が、ホームジムに最適な一本を見つける一助となれば幸いです。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">CLOUD GYM 公式オンラインパーソナル</span></div>
+<p class="official-ad-desc">遺伝子検査×専属トレーナーによる自宅向けマンツーマン指導の無料体験を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+4CL0VM+4RUO+5YJRM" target="_blank" rel="sponsored noopener noreferrer">CLOUD GYM公式を見る</a>
+</div>
+
 ## まとめ：賢く選んで、自宅トレーニングを次のレベルへ
 
 IROTECとBODYMAKER、どちらの180cmバーベルシャフトも、自宅でのトレーニングを充実させるための素晴らしい選択肢です。IROTECは特定の筋肉へのアプローチやグリップ感にこだわり、BODYMAKERは高重量への対応力と汎用性でリードしています。

@@ -217,6 +217,12 @@ MAKE BALANCE ソイプロテイン 1kg（ココア/カフェラテ/抹茶）
 
 プロテインは魔法の粉ではありません。あくまで毎日の食事で不足しがちなタンパク質を補う「栄養補助食品」です。プロテインだけに頼らず、バランスの取れた食事を基本とし、トレーニングと休息を組み合わせることが、理想の体作りへの近道です。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">FIXIT 公式オンラインストア</span></div>
+<p class="official-ad-desc">毎日続けやすい低糖質・高配合プロテインのフレーバーや公式限定価格を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+5EORLE+3T76+5ZEMP" target="_blank" rel="sponsored noopener noreferrer">FIXIT公式ストアを見る</a>
+</div>
+
 ### よくある質問
 
 <strong>Q1: プロテインを飲むと太りますか？</strong>

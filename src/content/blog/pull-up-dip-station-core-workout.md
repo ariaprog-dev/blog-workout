@@ -127,6 +127,12 @@ sidebarProducts:
 3. <strong>1回も懸垂ができないときの挫折防止</strong>:
    最初の1回が上がらない方は、<strong>トレーニング用ゴムチューブ（アシストバンド）</strong>をバーに結び、足や膝を引っ掛けて体重を補助してもらいましょう。無理な反動を使わず、正しい可動域で安全に筋力を伸ばしていけます。
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">KENSUI 公式ストア（TEDDY WORKS）</span></div>
+<p class="official-ad-desc">省スペースで設置できる日本製懸垂マシン「KENSUI」の仕様・設置条件を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+59BV5E+4XX0+5Z6WX" target="_blank" rel="sponsored noopener noreferrer">KENSUI公式を見る</a>
+</div>
+
 ## まとめ：自宅に「いつでも懸垂ができる環境」を持つ圧倒的価値
 
 多機能懸垂マシンは、<strong>「畳1枚分のスペースにジムの上半身トレーニングエリアをそのまま持ち込む」</strong>ような強力な器具です。

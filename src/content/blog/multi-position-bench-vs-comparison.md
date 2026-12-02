@@ -201,6 +201,12 @@ IROTECの最大の特徴は、単なるダンベル用ベンチにとどまら�
 
 ---
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">CLOUD GYM 公式オンラインパーソナル</span></div>
+<p class="official-ad-desc">遺伝子検査×専属トレーナーによる自宅向けマンツーマン指導の無料体験を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+4CL0VM+4RUO+5YJRM" target="_blank" rel="sponsored noopener noreferrer">CLOUD GYM公式を見る</a>
+</div>
+
 ### よくある質問（Q&A 3問）
 
 <strong>Q1: フラットベンチ（固定式）とマルチポジションベンチ（可変式）の選択基準は何ですか？</strong>  

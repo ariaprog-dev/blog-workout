@@ -245,6 +245,12 @@ sidebarProducts:
 
 ---
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">KENSUI 公式ストア（TEDDY WORKS）</span></div>
+<p class="official-ad-desc">省スペースで設置できる日本製懸垂マシン「KENSUI」の仕様・設置条件を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+59BV5E+4XX0+5Z6WX" target="_blank" rel="sponsored noopener noreferrer">KENSUI公式を見る</a>
+</div>
+
 ### よくある質問（Q&A 3問）
 
 <strong>Q1: ぶら下がり健康器と懸垂マシン（チンニングスタンド）の違いは何ですか？</strong>  

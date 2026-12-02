@@ -169,6 +169,12 @@ sidebarProducts:
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/guide/nutrition/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">プロテインと栄養の基礎｜種類と摂り方</a> ／ <a href="/blog/whey-protein-wpc-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">ホエイプロテイン WPCおすすめ比較ランキング</a> ／ <a href="/blog/valx-protein-home-workout-muscle/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">VALXホエイプロテインWPC徹底検証</a></p>
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">CLOUD GYM 公式オンラインパーソナル</span></div>
+<p class="official-ad-desc">遺伝子検査×専属トレーナーによる自宅向けマンツーマン指導の無料体験を確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+4CL0VM+4RUO+5YJRM" target="_blank" rel="sponsored noopener noreferrer">CLOUD GYM公式を見る</a>
+</div>
+
 ## よくある質問
 
 <strong>Q1: 一般的なクレアチンモノハイドレートと「クレアピュア（Creapure）」は何が違いますか？</strong>

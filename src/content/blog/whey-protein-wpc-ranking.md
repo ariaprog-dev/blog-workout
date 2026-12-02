@@ -219,6 +219,12 @@ VALXのホエイプロテインWPC 420gは、まさに「<strong>お試しサイ
 
 ---
 
+<div class="official-ad-callout" data-official-ad="1">
+<div class="official-ad-meta"><span class="official-ad-badge">PR・公式案内</span><span class="official-ad-label">ULTORA（ウルトラ）公式ストア</span></div>
+<p class="official-ad-desc">人工甘味料・保存料不使用の国産プロテイン全フレーバーを公式通販で確認できます。</p>
+<a class="official-ad-btn" href="https://px.a8.net/svt/ejp?a8mat=4B8ACQ+5CWGS2+4NL2+601S1" target="_blank" rel="sponsored noopener noreferrer">ULTORA公式ストアを見る</a>
+</div>
+
 ### まとめ：あなたの宅トレをサポートするWPCプロテインはどれ？
 
 今回のランキングでは、宅トレ愛好家としておすすめのWPCプロテインを紹介しました。
